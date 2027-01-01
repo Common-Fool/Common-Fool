@@ -2,7 +2,7 @@
 
 Not a developer. Zero coding skills, plenty of curiosity. I fix my own problems with AI and vibe coding, then share what works.
 
-📢 Updates and new projects: [Telegram channel](https://t.me/common_fool)
+📢 Updates and new projects: [Telegram channel](https://t.me/common_fool) · 🌐 [Website](https://common-fool.github.io)
 
 ## Desktop apps
 
